@@ -1,0 +1,11 @@
+supplier_id,item_id,quote_period,currency,unit_price,price_unit,delivery_terms,delivery_location,tax_basis,price_basis,source_ref
+DEMO-A,COUPLING,2025-02,usd,2600,metric ton,FCA,Demo Depot A,excluding tax,all-in; tier 1,New sheet row 3
+DEMO-A,GASKET,2025-02,USD,1.15,kg,FCA,Demo Depot A,excluding tax,all-in; tier 1,New sheet row 4
+DEMO-B,CLIP,2025-02,EUR,3.00,kg,FCA,Demo Depot B,excluding tax,base only,New sheet row 5
+DEMO-A,NEW-ONLY,2025-02,USD,750,mt,FCA,Demo Depot A,excluding tax,base only,New sheet row 6
+DEMO-A,SPACER,2025-02,USD,560,mt,FCA,Demo Depot A,excluding tax,base only,New sheet row 7
+DEMO-A,SPACER,2025-02,USD,570,mt,FCA,Demo Depot A,excluding tax,base only,New sheet row 8
+DEMO-C,FERRULE,2025-02,EUR,3200,mt,FCA,Demo Depot C,excluding tax,base only,New sheet row 9
+DEMO-A,BRACKET,2025-02,USD,4.10,kg,FCA,Demo Depot Z,excluding tax,base only,New sheet row 10
+DEMO-A,WRONG-PERIOD,2025-03,USD,9.10,kg,FCA,Demo Depot A,excluding tax,base only,New sheet row 11
+

@@ -1,0 +1,105 @@
+{
+  "source_id": "observatory-rehearsal-r1",
+  "items": [
+    {
+      "id": "D01",
+      "kind": "decision",
+      "status": "decided",
+      "summary": "採用東側入口。",
+      "owner": null,
+      "due_date": null,
+      "evidence": {
+        "statement": [
+          {
+            "line_id": "L01",
+            "quote": "確認採用東側入口。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "A01",
+      "kind": "action",
+      "status": "decided",
+      "summary": "更新入口圖。",
+      "owner": "場佈組",
+      "due_date": "2031-04-18",
+      "evidence": {
+        "statement": [
+          {
+            "line_id": "L02",
+            "quote": "我們會在 2031-04-18 前更新入口圖。主持：同意。"
+          }
+        ],
+        "owner": [
+          {
+            "line_id": "L02",
+            "quote": "場佈組：我們會"
+          }
+        ],
+        "due_date": [
+          {
+            "line_id": "L02",
+            "quote": "2031-04-18 前更新入口圖"
+          }
+        ]
+      }
+    },
+    {
+      "id": "A02",
+      "kind": "action",
+      "status": "decided",
+      "summary": "更新備案清單；負責人、期限尚未確認。",
+      "owner": null,
+      "due_date": null,
+      "evidence": {
+        "statement": [
+          {
+            "line_id": "L06",
+            "quote": "備案清單是不是可以下週五前排給場佈組？"
+          },
+          {
+            "line_id": "L07",
+            "quote": "備案清單確定要更新；負責人跟完成日期都還沒定。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "A03",
+      "kind": "action",
+      "status": "proposed",
+      "summary": "建議增設一個觀測點，尚未核定。",
+      "owner": null,
+      "due_date": null,
+      "evidence": {
+        "statement": [
+          {
+            "line_id": "L03",
+            "quote": "建議由引導組在 2031-04-20 加設一個觀測點。"
+          },
+          {
+            "line_id": "L04",
+            "quote": "增加觀測點先記成提案，今天沒定案。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "D02",
+      "kind": "decision",
+      "status": "unresolved",
+      "summary": "雨天是否改走室內，待下次討論。",
+      "owner": null,
+      "due_date": null,
+      "evidence": {
+        "statement": [
+          {
+            "line_id": "L05",
+            "quote": "下雨要不要改走室內，留到下次再決定。"
+          }
+        ]
+      }
+    }
+  ]
+}
