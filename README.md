@@ -13,6 +13,8 @@ Start with the relevant `skills/<name>/SKILL.md`. A compatible client can load t
 
 Run these commands from the repository root with Python 3.10+. The examples use invented data, need no install or account, and do not alter the inputs.
 
+**Windows PowerShell:** Run `py --version` or `python --version`. If it reports Python 3.10 or newer, use that command in place of `python3` in the examples below. See the [Python guide for Windows](https://docs.python.org/3/using/windows.html). Windows 使用者可先確認 `py` 或 `python` 的版本，再取代下方指令中的 `python3`。
+
 **1. Compare quotes / 比對報價**
 
 ```bash
