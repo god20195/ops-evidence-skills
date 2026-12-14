@@ -19,7 +19,7 @@ Run these commands from the repository root with Python 3.10+. The examples use 
 python3 skills/supplier-quote-delta/scripts/quote_delta.py skills/supplier-quote-delta/assets/baseline.csv skills/supplier-quote-delta/assets/current.csv --baseline-period 2025-01 --current-period 2025-02
 ```
 
-Expect 3 matched pairs and 6 rows to review. Verified price-only effects: USD +25 and EUR −50, never added together. 重複、不同幣別或不同交易條件的資料先列待查，不納入總額。
+Expect 3 matched pairs and 6 review records. Verified price-only effects: USD +25 and EUR −50, never added together. 重複、不同幣別或不同交易條件的資料先列待查，不納入總額。
 
 **2. Trace meeting actions / 核對會議待辦**
 
@@ -29,7 +29,7 @@ python3 skills/meeting-action-evidence/scripts/check_register.py skills/meeting-
 
 Expect 5 rows checked, 0 errors, 2 warnings and `manual_review_required: true`. 警告提醒你哪個欄位沒確認；程式核對引文，不判斷對方是否真的承諾。
 
-**Tell us where you got stuck.** If you have tried either example, please [open an issue](../../issues/new) with your OS, Python version, the command, and what you expected to see. Use only invented or otherwise shareable input; do not paste meeting transcripts or supplier records.
+**Tell us where you got stuck.** If you have tried either example, please [open an issue](https://github.com/god20195/ops-evidence-skills/issues/new) with your OS, Python version, the command, and what you expected to see. Use only invented or otherwise shareable input; do not paste meeting transcripts or supplier records.
 
 ## Why this exists
 
