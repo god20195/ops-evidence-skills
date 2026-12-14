@@ -37,6 +37,12 @@ Expect 5 rows checked, 0 errors, 2 warnings and `manual_review_required: true`. 
 
 A quote may get compared at the wrong unit or on different delivery terms; a proposed action can become a seemingly confirmed deadline. These skills do not automate approval. They preserve enough evidence to show what changed, what did not compare, and what still needs a person’s judgment.
 
+## What a passing check still needs
+
+In a self-run audit of five entries against [public W3C draft meeting minutes](https://www.w3.org/2026/09/03-dxwg-minutes), the checker found six unconfirmed fields and rejected a date that was not in the cited text. A second test linked a real name to the right line but assigned it to the wrong role: the line named a person to consult, not the person who owned the action. The checker passed that link with `manual_review_required: true`. Read the surrounding turns before assigning work. Also keep a proposal conditional when the meeting agreed to try a test, not to adopt the proposal.
+
+實例：引文提到「向誰請教」，不等於「由誰負責」；同意先做測試，也不等於決定採用。即使連結核對通過，仍要回原文確認。
+
 ## 中文快速開始
 
 - **報價差異：** 先用範例跑一次。以原報價的月用量計算單純價差；單位可換算，但幣別或交易條件不同要分開列，不能湊成總影響。
